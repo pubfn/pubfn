@@ -11,8 +11,8 @@ Most of my projects come from the same idea: I find something interesting, try t
 **[rchip8](https://github.com/pubfn/rchip8)**
 CHIP-8 emulator written in Rust. A second take on my original emulator, this time with more focus on separating the CPU, hardware and application layers.
 
-**[Chip8](https://github.com/pubfn/Chip8)**
-My first CHIP-8 emulator. Built to understand memory, registers, instruction execution, timers, input and display.
+**[Shinano](https://github.com/pubfn/Shinano)**
+A Go-based reverse engineering project focused on reproducing selected Azur Lane server systems, with protobuf handling and SQLite-backed game state.
 
 **[AntColony](https://github.com/pubfn/AntColony)**
 A small ant colony optimization simulation. I wanted to implement the algorithm myself and see how the behaviour changes as the environment changes.
